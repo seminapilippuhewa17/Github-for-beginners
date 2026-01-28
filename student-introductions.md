@@ -16,12 +16,12 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 
 <!-- Add your introduction below this line -->
 
-### [Your Name Here]
-- **GitHub Username:** @yourusername
-- **Location:** 
-- **Background:** 
-- **Learning Goals:** 
-- **Fun Fact:** 
-- **Date Added:** 
+### Semina Pilippuhewa
+- **GitHub Username:** @seminapilippuhewa17
+- **Location:** University of Ruhuna, Matara
+- **Background:** Undergraduate, Faculty of Science, UOR
+- **Learning Goals:** Mc in Statistics
+- **Fun Fact:** I can draw pencil arts
+- **Date Added:** 28/01/2026
 
 
